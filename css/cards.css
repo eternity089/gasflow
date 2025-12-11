@@ -1,0 +1,72 @@
+main{
+  width: 100%;
+  gap: 40px;
+  margin: 60px 0;
+}
+
+.cards{
+  width: 90%;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+
+.card{
+  display: flex;
+  flex-direction: column;
+  height: 480px;
+  width: 400px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  gap: 20px;
+  background-color: white;
+}
+
+.card> .header-button{
+  width: 70%;
+}
+
+.card img{
+  border-radius: 15px;
+}
+
+.card h3{
+  width: auto;
+  text-transform: none;
+}
+
+@media (max-width: 768px) {
+  .card{
+    width: 250px;
+    height: 300px;
+    gap: 15px;
+    border-radius: 20px;
+  }
+  .card img{
+    width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards{
+    gap: 10px;
+  }
+  .card{
+    padding: 10px 0;
+    width: 180px;
+    height: 260px;
+    gap: 10px;
+  }
+  .card img{
+    width: 150px;
+  }
+  main .header-button{
+    display: block;
+  }
+  .header-button{
+    padding: 8px 12px;
+  }
+}

@@ -1,0 +1,57 @@
+
+main{
+  width: 100%;
+  margin: 100px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main .container{
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.contacts{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (max-width: 768px) {
+  main{
+    width: 100%;
+    margin: 50px 0;
+  }
+  main .container{
+    width: 95%;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .contacts{
+    width: 100%;
+  }
+  .map{
+    width: 100%;
+  }
+  iframe{
+    width: 100%;
+  }
+  h2{
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  h2{
+    font-size: 18px;
+  }
+  iframe{
+    height: 450px;
+  }
+}

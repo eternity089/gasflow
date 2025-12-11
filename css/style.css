@@ -1,0 +1,714 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: 'ttravels';
+  background-color: #F9F8FB;
+  font-size: 20px;
+}
+
+@font-face {
+  font-family: 'Gotham-b';
+  src: url(../fonts/Gotham\ Pro/gothampro_bold.ttf);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Gotham-m';
+  src: url(../fonts/Gotham\ Pro/gothampro_medium.ttf);
+}
+
+@font-face {
+  font-family: 'ttravels';
+  src: url(../fonts/tt-travels/TT\ Travels-Regular.otf);
+}
+
+h1, h2{
+  font-family: 'Gotham-b';
+}
+
+h1{
+  font-size: 56px;
+  color: white;
+}
+
+h2{
+  font-size: 36px;
+  text-transform: uppercase;
+  font-family: 'Gotham-b';
+  color: #1A3A5F;
+  margin: 0;
+
+}
+
+h3{
+  font-size: 24px;
+  text-transform: uppercase;
+  color: #1A3A5F;
+  margin: 0;
+  font-family: 'Gotham-m';
+  font-weight: 200;
+}
+
+
+li, a{
+  font-family: 'ttravels';
+  list-style-type: none;
+  text-decoration: none;
+}
+
+.line{
+  width: 0;
+  background-color: #1A3A5F;
+  height: 0.25px;
+  transition: width 0.4s ease-in-out;
+}
+footer .line{
+  background-color: white;
+}
+
+.header-button, .main-button {
+  position: relative;       /* обязательно! */
+  overflow: hidden;         /* нужно для заливки */
+  color: #F05A28;
+  border: 1px solid #F05A28;
+  padding: 16px 32px;
+  border-radius: 42px;
+  background-color: white;
+  font-family: 'ttravels';
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 0;
+}
+
+.header-button::before, .main-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;                 /* равняется top:0; left:0; right:0; bottom:0 */
+  width: 0%;                /* стартовая ширина */
+  height: 100%;
+  background: #F05A28;
+  z-index: -1;              /* заливка под текстом */
+  transition: width 0.4s ease-in-out;
+}
+
+.header-button:hover::before, .main-button:hover::before {
+  width: 100%;              /* плавное расширение */
+}
+
+.header-button:hover, .main-button:hover {
+  color: white;             /* текст становится белым */
+}
+
+
+
+a:hover .line{
+  width: 100%;
+}
+
+p{
+  line-height: 40px;
+}
+
+.main-button{
+  border: none;
+}
+
+.header-button:hover{
+  border: 1px solid #F05A28;
+}
+
+@media screen and (max-width: 768px) {
+  h1{
+    font-size: 36px;
+  }
+  h2{
+    font-size: 24px;
+  }
+  .main-button, .header-button{
+    font-size: 16px;
+    padding: 14px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1{
+    font-size: 24px;
+  }
+  h2{
+    font-size: 18px;
+  }
+  .main-button, .header-button{
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+}
+
+
+/* модальное окно */
+
+.modal {
+  display: none; /* Скрыто по умолчанию */
+  position: fixed; /* Фиксированное положение */
+  z-index: 100; /* Поверх всего */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto; /* Если контент не помещается */
+  background-color: rgba(0,0,0,0.4); /* Затемненный фон */
+}
+
+.modal-container {
+  position: relative;
+  background-color: #fefefe;
+  margin: 5% auto; /* Центрирование */
+  padding: 20px;
+  border: 1px solid #888;
+  width: 600px; /* Ширина окна */
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content h2{
+  text-align: center;
+}
+
+.modal-content{
+  margin-top: 40px;
+}
+
+.close-btn{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.modal-content, .modal-content form{
+  width: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.modal-content form input, .modal-container form textarea{
+  width: 410px;
+}
+
+.modal-container form button{
+  width: 470px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .modal-container{
+    width: 450px;
+  }
+
+  .modal-content, .modal-content form{
+    width: 400px;
+    gap: 20px;
+  }
+  .modal-content form input, .modal-container form textarea{
+    width: 80%;
+    padding: 15px 20px;
+  }
+  .modal-container form button{
+    width: 360px;
+  }
+}
+
+
+/* header */
+header{
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-container{
+  display: flex;
+  width: 90%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav, .nav{
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  align-items: center;
+}
+header li, header a{
+  color: #1A3A5F;
+
+}
+
+.mobile-menu{
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+  header, footer{
+    font-size: 16px;
+  }
+
+  nav, .nav{
+    gap: 40px;
+  }
+
+  header img, footer img{
+    width: 150px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  header { margin-top: 20px; }
+  .header-container { width: 92%; }
+
+  /* прячем десктопное nav и основную кнопку */
+  nav { display: none; }
+  .header-button { display: none; }
+
+  /* бургер */
+  .burger {
+    width: 30px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+  .burger span {
+    height: 3px;
+    background: #1A3A5F;
+    border-radius: 2px;
+    transition: transform .28s cubic-bezier(.2,.9,.2,1), opacity .2s;
+    transform-origin: center;
+  }
+  .burger:focus { outline: none; }
+
+  /* крест/анимация */
+  .burger.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+  .burger.active span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  .burger.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+
+  /* мобильное меню — важно: не используем display:none для анимации */
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 18px 22px;
+    background: #F9F8FB;
+    width: 100%;
+    box-sizing: border-box;
+    /* Начальное состояние — скрытое, но анимируемое */
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height .36s ease, opacity .28s ease, transform .28s ease;
+    transform: translateY(-6px);
+    pointer-events: none;
+  }
+
+  .mobile-menu a {
+    color: #1A3A5F;
+    font-family: 'ttravels';
+    font-size: 20px;
+    text-decoration: none;
+    line-height: 1;
+  }
+
+  .mobile-menu .header-button {
+    display: inline-block;
+  }
+
+  /* активное состояние — раскрыто */
+  .mobile-menu.active {
+    max-height: 480px; /* достаточно для нескольких пунктов; при большом контенте увеличь */
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  /* аккуратный переход для линий навигации (если используются) */
+  a .line { transition: width .28s; }
+}
+
+
+/* основной контент */
+
+main{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+.first-page{
+  width: 90%;
+  background-image: url(../img/first-img.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 50px;
+  height: 906px;
+  display: flex;
+  align-items: center;
+}
+
+.first-content{
+  width: 60%;
+  margin-left: 40px;
+  margin-top: 100px;
+}
+
+@media (max-width: 768px) {
+  .first-page{
+    height: 70vh;
+    background-position: 30%;
+    border-radius: 20px;
+  }
+
+  .first-content{
+    width: 80%;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .first-page{
+    background-position: 50%;
+  }
+  .first-content{
+    margin-left: 20px;
+  }
+}
+
+.second-page{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 85px;
+}
+
+.cards{
+  width: 85%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.card{
+  border: 1px solid #EAEAEA;
+  width: 450px;
+  height: 150px;
+  border-radius: 30px;
+  box-shadow: 0px 2px 4px 0 rgb(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  display: flex;
+  gap: 30px;
+  padding-left: 30px;
+  background-color: white;
+}
+
+.card>h3{
+  width: 50%;
+}
+
+@media (max-width: 768px) {
+  .second-page{
+    gap: 60px;
+  }
+  .cards{
+    width: 95%;
+    gap: 20px;
+  }
+
+  .card{
+    width: 320px;
+    height: 100px;
+    gap: 15px;
+    padding-left: 15px;
+  }
+
+  h3{
+    font-size: 18px;
+  }
+
+  main{
+    gap: 60px;
+  }
+
+  h2{
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  h3{
+    font-size: 16px;
+  }
+}
+
+
+.third-page{
+  padding: 70px 0;
+  background-color: #C0C4F8;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.third-container{
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.third-page h2{
+  color: white;
+}
+
+.third-content{
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 50px;
+}
+
+@media (max-width: 768px) {
+  .third-container{
+    flex-direction: column;
+    gap: 40px;
+  }
+  .third-img img{
+    width: 100%;
+  }
+  .third-content{
+    width: 100%;
+    gap: 20px;
+  }
+  .third-content p{
+    font-size: 16px;
+    line-height: 150%;
+  }
+}
+
+@media (max-width: 480px) {
+  .third-content p, p{
+    font-size: 14px;
+  }
+}
+
+.fourth-page{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+.fourth-page .cards{
+  width: 91%;
+  gap: 40px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.fourth-page .card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  width: 400px;
+  height: 180px;
+  gap: 30px;
+  padding: 40px 0;
+}
+
+.fourth-page .card h3{
+  width: auto;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .second-page{
+    gap: 60px;
+  }
+  .cards{
+    width: 95%;
+    gap: 20px;
+  }
+
+  .card{
+    width: 320px;
+    height: 100px;
+    gap: 15px;
+    padding-left: 15px;
+  }
+  h3{
+    font-size: 18px;
+  }
+
+  main{
+    gap: 60px;
+  }
+
+  h2{
+    text-align: center;
+  }
+
+  .fourth-page .card{
+    width: 200px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  h3{
+    font-size: 16px;
+  }
+  .fourth-page .cards{
+    gap: 20px;
+  }
+
+  .fourth-page .card{
+    padding: 25px 0px;
+    width: 180px;
+    height: 100px;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .fourth-page img{
+    min-width: 60px;
+    width: 100px;
+  }
+}
+
+.form-page{
+  width: 100%;
+  background: url(../img/form-bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-container{
+  width: 670px;
+  padding: 40px 0;
+  background: #C0C4F8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+}
+
+.form-container h2{
+  color: white;
+}
+
+.form-container form{
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+form input, form textarea{
+  font-family: 'ttravels';
+  padding: 20px 30px;
+  border-radius: 30px;
+  border: 1px solid #999FE6;
+  resize: none;
+  width: 450px;
+  max-width: 450px;
+}
+form textarea{
+  height: 200px;
+ max-height: 200px; 
+}
+
+input::placeholder, textarea::placeholder{
+  color: #1A3A5F65;
+}
+
+@media (max-width: 768px) {
+  .form-container{
+    width: 500px;
+  }
+  .form-container form{
+    gap: 15px;
+  }
+  form input, form textarea{
+    width: 350px;
+  }
+}
+
+
+/* подвал */
+
+footer{
+  background-color: #1A3A5F;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 0;
+}
+
+.footer-container{
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer li, footer a{
+  color: white;
+
+}
+
+@media (max-width: 480px) {
+  .footer-container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .nav{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+}
+
+
+
+
+

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gasflow - Главная</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <img src="../img/logo.png" alt="logo">
+      <!-- Бургер (помести рядом с логотипом) -->
+      <div class="burger" aria-label="menu" aria-expanded="false" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <li><a href="index.html">Главная <div class="line"></div></a></li>
+        <li><a href="products.html">Продукция <div class="line"></div></a></li>
+        <li><a href="contacts.html">Контакты <div class="line"></div></a></li>
+      </nav>
+
+      <button class="header-button">Оформить заявку</button>
+    </div>
+  </header>
+
+  <!-- мобильное меню (может быть сразу после header) -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="index.html">Главная</a>
+    <a href="products.html">Продукция</a>
+    <a href="contacts.html">Контакты</a>
+    <button class="header-button">Оформить заявку</button>
+  </div>
+
+  <div class="modal" id="myModal">
+    <div class="modal-container">
+      <div class="close-btn">
+        <img src="../img/close.png" alt="close">
+      </div>
+      <div class="modal-content">
+        <h2>Заполните форму, и <br> мы свяжемся с вами</h2>
+        <form action="" method="post">
+          <input type="text" name="fio" placeholder="Фамилия Имя Отчество">
+          <input type="email" name="email" id="" placeholder="Электронная почта">
+          <input type="text" placeholder="Город">
+          <textarea name="" id="" placeholder="Доп. информация" maxlength="1000"></textarea>
+          <button type="submit" class="header-button">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <main>
+    <div class="first-page">
+      <div class="first-content">
+        <h1>Умные решения для газовых систем: надёжность, которой <br>не нужно бояться</h1>
+        <button class="main-button">Оформить заявку</button>
+      </div>
+    </div>
+    <div class="second-page">
+      <h2>Почему выбирают именно нас</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="../img/card1.png" alt="">
+          <h3>Сертифицированная продукция</h3>
+        </div>
+        <div class="card">
+          <img src="../img/card2.png" alt="">
+          <h3>Гарантия безопасности</h3>
+        </div>
+        <div class="card">
+          <img src="../img/card3.png" alt="">
+          <h3>Быстрая доставка</h3>
+        </div>
+        <div class="card">
+          <img src="../img/card4.png" alt="">
+          <h3>Гарантия до 10 лет</h3>
+        </div>
+        <div class="card">
+          <img src="../img/card5.png" alt="">
+          <h3>Круглосуточная тех.поддержка</h3>
+        </div>
+        <div class="card">
+          <img src="../img/card6.png" alt="">
+          <h3>Индивидуальный подход</h3>
+        </div>
+      </div>
+    </div>
+    <div class="third-page">
+      <div class="third-container">
+        <div class="third-content">
+          <h2>На рынке более 15 лет</h2>
+          <p>Наша компания разрабатывает и производит надёжное газовое оборудование для бытовых и промышленных нужд. Мы
+            полностью контролируем каждый этап — от проектирования до выпуска готовой продукции, обеспечивая высокое
+            качество, безопасность и долговечность. Нам доверяют клиенты по всей стране благодаря профессиональному
+            подходу и устойчивой работе, проверенной временем.</p>
+          <button class="main-button">Оформить заказ</button>
+        </div>
+        <div class="third-img">
+          <img src="../img/third-img.png" alt="">
+        </div>
+      </div>
+    </div>
+    <div class="fourth-page">
+      <h2>мы производим</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="../img/product1.png" alt="">
+          <h3>Котлы</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product2.png" alt="">
+          <h3>Счетчики</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product3.png" alt="">
+          <h3>Водонагреватели</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product4.png" alt="">
+          <h3>Плиты</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product5.png" alt="">
+          <h3>Духовки</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product6.png" alt="">
+          <h3>Баллоны</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product7.png" alt="">
+          <h3>Балонное <br>оборудование</h3>
+        </div>
+        <div class="card">
+          <img src="../img/product8.png" alt="">
+          <h3>Фильтры</h3>
+        </div>
+      </div>
+      <button class="header-button">Перейти в каталог</button>
+    </div>
+    <div class="form-page">
+      <div class="form-container">
+        <h2>Оформление заявки</h2>
+        <form action="" method="post">
+          <input type="text" name="fio" placeholder="Фамилия Имя Отчество">
+          <input type="email" name="email" id="" placeholder="Электронная почта">
+          <input type="text" placeholder="Город">
+          <textarea name="" id="" placeholder="Доп. информация" maxlength="1000"></textarea>
+          <button type="submit" class="main-button">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <img src="../img/logo-footer.png" alt="logo">
+      <div class="nav">
+        <li><a href="index.html">Главная <div class="line"></div></a></li>
+        <li><a href="products.html">Продукция <div class="line"></div></a></li>
+        <li><a href="contacts.html">Контакты <div class="line"></div></a></li>
+      </div>
+      <button class="main-button">Оформить заявку</button>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+</body>
+
+</html>

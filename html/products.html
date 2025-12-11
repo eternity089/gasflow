@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Товары</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/cards.css">
+  <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon">
+</head>
+<body>
+ <header>
+    <div class="header-container">
+      <img src="../img/logo.png" alt="logo">
+      <!-- Бургер (помести рядом с логотипом) -->
+      <div class="burger" aria-label="menu" aria-expanded="false" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <li><a href="index.html">Главная <div class="line"></div></a></li>
+        <li><a href="products.html">Продукция <div class="line"></div></a></li>
+        <li><a href="contacts.html">Контакты <div class="line"></div></a></li>
+      </nav>
+
+      <button class="header-button">Оформить заявку</button>
+    </div>
+  </header>
+
+  <!-- мобильное меню (может быть сразу после header) -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="index.html">Главная</a>
+    <a href="products.html">Продукция</a>
+    <a href="contacts.html">Контакты</a>
+    <button class="header-button">Оформить заявку</button>
+  </div>
+
+  <div class="modal" id="myModal">
+    <div class="modal-container">
+      <div class="close-btn">
+        <img src="../img/close.png" alt="close">
+      </div>
+      <div class="modal-content">
+        <h2>Заполните форму, и <br> мы свяжемся с вами</h2>
+        <form action="" method="post">
+          <input type="text" name="fio" placeholder="Фамилия Имя Отчество">
+          <input type="email" name="email" id="" placeholder="Электронная почта">
+          <input type="text" placeholder="Город">
+          <textarea name="" id="" placeholder="Доп. информация" maxlength="1000"></textarea>
+          <button type="submit" class="header-button">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <main>
+    <div class="cards">
+      <div class="card">
+        <img src="../img/prod-card1.png" alt="">
+        <h3>Газовый котел</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/cotel2.png" alt="">
+        <h3>Газовый котел</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/cotel3.png" alt="">
+        <h3>Газовый котел</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/cotel4.png" alt="">
+        <h3>Газовый котел</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <img src="../img/plita1.png" alt="">
+        <h3>Газовая плита</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/plita2.png" alt="">
+        <h3>Газовая плита</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/plita3.png" alt="">
+        <h3>Газовая плита</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/plita4.png" alt="">
+        <h3>Газовая плита</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <img src="../img/prod-card1.png" alt="">
+        <h3>Газовая духовка</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/prod-card1.png" alt="">
+        <h3>Газовая духовка</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/prod-card1.png" alt="">
+        <h3>Газовая духовка</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+      <div class="card">
+        <img src="../img/prod-card1.png" alt="">
+        <h3>Газовая духовка</h3>
+        <button type="submit" class="header-button">Оформить</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <img src="../img/logo-footer.png" alt="logo">
+      <div class="nav">
+        <li><a href="index.html">Главная <div class="line"></div></a></li>
+        <li><a href="products.html">Продукция <div class="line"></div></a></li>
+        <li><a href="contacts.html">Контакты <div class="line"></div></a></li>
+      </div>
+      <button class="main-button">Оформить заявку</button>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+</body>
+</html>
